@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../jkkniu-result-backend"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../jkkniu-result-frontend"
+		}
+	],
+	"settings": {}
+}
